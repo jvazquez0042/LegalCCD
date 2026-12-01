@@ -1,0 +1,22 @@
+===========================================================
+ E9M - Comprobacion previa (red de produccion)
+===========================================================
+Fecha y hora: 30/11/2026 11:11:35,35
+Equipo:       workstation
+Prototipo:    <project>\Software producci�n\Soft\v03_Interfaz mejorada
+
+============================================================
+ E9. Bateria adversarial
+============================================================
+Prototipo : <project>\Software producci�n\Soft\v03_Interfaz mejorada
+Red       : mainnet
+Endpoint  : https://cardano-mainnet.blockfrost.io/api
+Config    : <project>\_AP\03_Experimentos\mainnet\config_mainnet.json
+Cartera   : addr1v9dghr8h4tgf9n34wy0pr6gqlpl7ajqa5pulz57pjn4we2g9zaf5z
+Entorno   : Windows-AMD64-workstation
+Casos     : A1,A2,A3,A4,A5,A6
+Repeticiones por caso: 3
+Saldo     : 10.000000 ADA
+Anclajes estimados: 25  (~4.375 ADA en comisiones)
+
+Comprobacion previa superada. No se ha emitido ninguna transaccion.

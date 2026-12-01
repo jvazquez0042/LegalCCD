@@ -1,0 +1,1117 @@
+[
+  {
+    "operacion": "anclaje",
+    "caso": "A1",
+    "documento": "LCD-ADV-A1-1.txt",
+    "id_registro": "LCD-5E3C11DBDD97",
+    "digest": "91bcc0641dba290ea2a5a9ffa7b3cb48729fee6e886d8640f2a5a818bde57a09",
+    "txid": "7598919e466435ea2d9481872b8575f807d8d7b264f8ee463c41b607a6688674",
+    "exito": true,
+    "bloque": 14267590,
+    "fee_lovelace": 175005,
+    "t_confirmacion_s": 35.086,
+    "mensaje": "Transacción enviada a mainnet. TxID: 7598919e466435ea2d9481872b8575f807d8d7b264f8ee463c41b607a6688674 Confirmada en el bloque 14267590.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:14:00+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "7598919e466435ea2d9481872b8575f807d8d7b264f8ee463c41b607a6688674",
+    "exito": true,
+    "bloque": 14267590,
+    "digest_esperado": "2df53a9fe5b31493355a89302fe12ad907b43b0623e539406d091a4e81437ae0",
+    "digest_en_cadena": "91bcc0641dba290ea2a5a9ffa7b3cb48729fee6e886d8640f2a5a818bde57a09",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-5E3C11DBDD97",
+      "ts": "2026-11-30T10:12:50.451010+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "91bcc0641dba290ea2a5a9ffa7b3cb48729fee6e886d8640f2a5a818bde57a09"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267590.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:14:01+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "7598919e466435ea2d9481872b8575f807d8d7b264f8ee463c41b607a6688674",
+    "exito": true,
+    "bloque": 14267590,
+    "digest_esperado": "281347761ba0503137f6dee57fac16927fa1489e8bf74ae0585af327d3f042e5",
+    "digest_en_cadena": "91bcc0641dba290ea2a5a9ffa7b3cb48729fee6e886d8640f2a5a818bde57a09",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-5E3C11DBDD97",
+      "ts": "2026-11-30T10:12:50.451010+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "91bcc0641dba290ea2a5a9ffa7b3cb48729fee6e886d8640f2a5a818bde57a09"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267590.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:14:02+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "7598919e466435ea2d9481872b8575f807d8d7b264f8ee463c41b607a6688674",
+    "exito": true,
+    "bloque": 14267590,
+    "digest_esperado": "4c11ec15624f95f9c12b4fd462144a9c375cff32302fcc1e8077116c57c27137",
+    "digest_en_cadena": "91bcc0641dba290ea2a5a9ffa7b3cb48729fee6e886d8640f2a5a818bde57a09",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-5E3C11DBDD97",
+      "ts": "2026-11-30T10:12:50.451010+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "91bcc0641dba290ea2a5a9ffa7b3cb48729fee6e886d8640f2a5a818bde57a09"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267590.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:14:03+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A1",
+    "documento": "LCD-ADV-A1-2.txt",
+    "id_registro": "LCD-4769AF5F4856",
+    "digest": "6cd5e0164a0041c15dc7e8ad53a332cd7e4579744ad3a88a2c0de0460546f125",
+    "txid": "1dc3f8e0344298bb511f4124d982faf842bb1dfd3350e05b367f2a8f1ee5ca97",
+    "exito": true,
+    "bloque": 14267594,
+    "fee_lovelace": 175005,
+    "t_confirmacion_s": 28.902,
+    "mensaje": "Transacción enviada a mainnet. TxID: 1dc3f8e0344298bb511f4124d982faf842bb1dfd3350e05b367f2a8f1ee5ca97 Confirmada en el bloque 14267594.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:15:06+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "1dc3f8e0344298bb511f4124d982faf842bb1dfd3350e05b367f2a8f1ee5ca97",
+    "exito": true,
+    "bloque": 14267594,
+    "digest_esperado": "b18bcd8b2048b9af96dfe75c697467552b3c8b2780faf9a7b52058ff6fb0a694",
+    "digest_en_cadena": "6cd5e0164a0041c15dc7e8ad53a332cd7e4579744ad3a88a2c0de0460546f125",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-4769AF5F4856",
+      "ts": "2026-11-30T10:14:03.061027+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "6cd5e0164a0041c15dc7e8ad53a332cd7e4579744ad3a88a2c0de0460546f125"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267594.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:15:07+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "1dc3f8e0344298bb511f4124d982faf842bb1dfd3350e05b367f2a8f1ee5ca97",
+    "exito": true,
+    "bloque": 14267594,
+    "digest_esperado": "0a6343343f00a576f02c1b4ff712b2688adb3c713fa329f22bc6e3b90a30e85b",
+    "digest_en_cadena": "6cd5e0164a0041c15dc7e8ad53a332cd7e4579744ad3a88a2c0de0460546f125",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-4769AF5F4856",
+      "ts": "2026-11-30T10:14:03.061027+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "6cd5e0164a0041c15dc7e8ad53a332cd7e4579744ad3a88a2c0de0460546f125"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267594.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:15:08+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "1dc3f8e0344298bb511f4124d982faf842bb1dfd3350e05b367f2a8f1ee5ca97",
+    "exito": true,
+    "bloque": 14267594,
+    "digest_esperado": "fe3308a658d2f2ec81722566ac0b9ad2622e88da75d2fb7d3db66de071c9fe88",
+    "digest_en_cadena": "6cd5e0164a0041c15dc7e8ad53a332cd7e4579744ad3a88a2c0de0460546f125",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-4769AF5F4856",
+      "ts": "2026-11-30T10:14:03.061027+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "6cd5e0164a0041c15dc7e8ad53a332cd7e4579744ad3a88a2c0de0460546f125"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267594.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:15:09+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A1",
+    "documento": "LCD-ADV-A1-3.txt",
+    "id_registro": "LCD-8CAD895DDADF",
+    "digest": "d7c7c8886eeb8572f90001e71822dcd8926be6dcebccfdcd4f7eb87e1d6c88d1",
+    "txid": "abd91f3ce3c7d93b466f4f69c9424ef91605e4c6870dd5260386751cc732bf00",
+    "exito": true,
+    "bloque": 14267599,
+    "fee_lovelace": 175005,
+    "t_confirmacion_s": 28.591,
+    "mensaje": "Transacción enviada a mainnet. TxID: abd91f3ce3c7d93b466f4f69c9424ef91605e4c6870dd5260386751cc732bf00 Confirmada en el bloque 14267599.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:16:13+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "abd91f3ce3c7d93b466f4f69c9424ef91605e4c6870dd5260386751cc732bf00",
+    "exito": true,
+    "bloque": 14267599,
+    "digest_esperado": "ced6875d9d864811065b5b7870121aeb7e1869ce04bd5ac4501fc55da5e362a1",
+    "digest_en_cadena": "d7c7c8886eeb8572f90001e71822dcd8926be6dcebccfdcd4f7eb87e1d6c88d1",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-8CAD895DDADF",
+      "ts": "2026-11-30T10:15:09.432383+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "d7c7c8886eeb8572f90001e71822dcd8926be6dcebccfdcd4f7eb87e1d6c88d1"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267599.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:16:13+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "abd91f3ce3c7d93b466f4f69c9424ef91605e4c6870dd5260386751cc732bf00",
+    "exito": true,
+    "bloque": 14267599,
+    "digest_esperado": "bfa3f4e193c939e5b0df846c382786ed12a1bc19bcd2a9b30f05c97e8d9e8e6e",
+    "digest_en_cadena": "d7c7c8886eeb8572f90001e71822dcd8926be6dcebccfdcd4f7eb87e1d6c88d1",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-8CAD895DDADF",
+      "ts": "2026-11-30T10:15:09.432383+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "d7c7c8886eeb8572f90001e71822dcd8926be6dcebccfdcd4f7eb87e1d6c88d1"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267599.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:16:14+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "abd91f3ce3c7d93b466f4f69c9424ef91605e4c6870dd5260386751cc732bf00",
+    "exito": true,
+    "bloque": 14267599,
+    "digest_esperado": "09bb73ffbdac597dbac0a5798fbaf2316e864e4b13701db694a50e95a2be5b28",
+    "digest_en_cadena": "d7c7c8886eeb8572f90001e71822dcd8926be6dcebccfdcd4f7eb87e1d6c88d1",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-8CAD895DDADF",
+      "ts": "2026-11-30T10:15:09.432383+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "d7c7c8886eeb8572f90001e71822dcd8926be6dcebccfdcd4f7eb87e1d6c88d1"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267599.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:16:15+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A2",
+    "documento": "LCD-ADV-A2a-1.txt",
+    "id_registro": "LCD-23EE842CDEAA",
+    "digest": "cc8ff183646d156fc44345d6786cf45e8016dff12318e7591cc19e17c31f0f51",
+    "txid": "0e0855405852a3cb1fb83c53e13fea52c81fae87854cedfffb75dac471624b09",
+    "exito": true,
+    "bloque": 14267601,
+    "fee_lovelace": 175005,
+    "t_confirmacion_s": 39.328,
+    "mensaje": "Transacción enviada a mainnet. TxID: 0e0855405852a3cb1fb83c53e13fea52c81fae87854cedfffb75dac471624b09 Confirmada en el bloque 14267601.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:17:29+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A2",
+    "documento": "LCD-ADV-A2b-1.txt",
+    "id_registro": "LCD-F35B8235D442",
+    "digest": "a0e975a9f714c2982e3c56584b08f7fb8434d2ebd66fe4c896b328efae6a94ea",
+    "txid": "4407c871bb436fb8b14517c06519457d1d9d0e52ff8a92040fbda2d63074ee6e",
+    "exito": true,
+    "bloque": 14267603,
+    "fee_lovelace": 175005,
+    "t_confirmacion_s": 12.552,
+    "mensaje": "Transacción enviada a mainnet. TxID: 4407c871bb436fb8b14517c06519457d1d9d0e52ff8a92040fbda2d63074ee6e Confirmada en el bloque 14267603.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:18:17+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "4407c871bb436fb8b14517c06519457d1d9d0e52ff8a92040fbda2d63074ee6e",
+    "exito": true,
+    "bloque": 14267603,
+    "digest_esperado": "cc8ff183646d156fc44345d6786cf45e8016dff12318e7591cc19e17c31f0f51",
+    "digest_en_cadena": "a0e975a9f714c2982e3c56584b08f7fb8434d2ebd66fe4c896b328efae6a94ea",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-F35B8235D442",
+      "ts": "2026-11-30T10:17:29.736062+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "a0e975a9f714c2982e3c56584b08f7fb8434d2ebd66fe4c896b328efae6a94ea"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267603.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:18:18+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "ad5c8a7edb43d255ab37045e8e86b8931da09cff619ad08a73e3de11d2ef8690",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "cc8ff183646d156fc44345d6786cf45e8016dff12318e7591cc19e17c31f0f51",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:18:18+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A2",
+    "documento": "LCD-ADV-A2a-2.txt",
+    "id_registro": "LCD-03C4E93349CC",
+    "digest": "f3c20797f99ca7fa4c5c94ae41acaec0fde8997da745e848c2c41d3dd54bf4b8",
+    "txid": "f01f88001ae5df029b43126ee5a5516e6f7a56f0285b2e52ad47c8f30bd00578",
+    "exito": true,
+    "bloque": 14267607,
+    "fee_lovelace": 175005,
+    "t_confirmacion_s": 88.711,
+    "mensaje": "Transacción enviada a mainnet. TxID: f01f88001ae5df029b43126ee5a5516e6f7a56f0285b2e52ad47c8f30bd00578 Confirmada en el bloque 14267607.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:20:22+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A2",
+    "documento": "LCD-ADV-A2b-2.txt",
+    "id_registro": "LCD-F817C9C0063C",
+    "digest": "1d8629b85f1184de87c853579841c4774bd8137cc23232785ab5964f0acd3ed2",
+    "txid": "a0f4e4301792a9be84c1dff63516a52eba7ce3d13112f6641c255f14cbbf2764",
+    "exito": true,
+    "bloque": 14267611,
+    "fee_lovelace": 175005,
+    "t_confirmacion_s": 39.512,
+    "mensaje": "Transacción enviada a mainnet. TxID: a0f4e4301792a9be84c1dff63516a52eba7ce3d13112f6641c255f14cbbf2764 Confirmada en el bloque 14267611.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:21:36+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "a0f4e4301792a9be84c1dff63516a52eba7ce3d13112f6641c255f14cbbf2764",
+    "exito": true,
+    "bloque": 14267611,
+    "digest_esperado": "f3c20797f99ca7fa4c5c94ae41acaec0fde8997da745e848c2c41d3dd54bf4b8",
+    "digest_en_cadena": "1d8629b85f1184de87c853579841c4774bd8137cc23232785ab5964f0acd3ed2",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-F817C9C0063C",
+      "ts": "2026-11-30T10:20:22.382135+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "1d8629b85f1184de87c853579841c4774bd8137cc23232785ab5964f0acd3ed2"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267611.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:21:37+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "aa12a388a3315c145c2895f4a2c81d6093e8f9a0b91e5bec813739add76c2d90",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "f3c20797f99ca7fa4c5c94ae41acaec0fde8997da745e848c2c41d3dd54bf4b8",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:21:38+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A2",
+    "documento": "LCD-ADV-A2a-3.txt",
+    "id_registro": "LCD-F67DDD8FC436",
+    "digest": "4e3307dab68bee832debffb1d56d656d424e80f15438ceb65c44e4b58ae31c9a",
+    "txid": "5199ad573f9bc3038e73d6b5b4641dbd7c56759e70a15b9c16c306e79f813ce6",
+    "exito": true,
+    "bloque": 14267613,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 12.348,
+    "mensaje": "Transacción enviada a mainnet. TxID: 5199ad573f9bc3038e73d6b5b4641dbd7c56759e70a15b9c16c306e79f813ce6 Confirmada en el bloque 14267613.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:22:25+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A2",
+    "documento": "LCD-ADV-A2b-3.txt",
+    "id_registro": "LCD-0ACE04E5E567",
+    "digest": "54684f81030154fa825811968b5edddaf055eb5be157562610648e2e3b26e1bf",
+    "txid": "23e7d78965365d13e91df8c5f1a60818ef4a99be5ba4dac9fb9985b8c9177d78",
+    "exito": true,
+    "bloque": 14267617,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 12.174,
+    "mensaje": "Transacción enviada a mainnet. TxID: 23e7d78965365d13e91df8c5f1a60818ef4a99be5ba4dac9fb9985b8c9177d78 Confirmada en el bloque 14267617.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:23:12+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "23e7d78965365d13e91df8c5f1a60818ef4a99be5ba4dac9fb9985b8c9177d78",
+    "exito": true,
+    "bloque": 14267617,
+    "digest_esperado": "4e3307dab68bee832debffb1d56d656d424e80f15438ceb65c44e4b58ae31c9a",
+    "digest_en_cadena": "54684f81030154fa825811968b5edddaf055eb5be157562610648e2e3b26e1bf",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-0ACE04E5E567",
+      "ts": "2026-11-30T10:22:25.500554+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "54684f81030154fa825811968b5edddaf055eb5be157562610648e2e3b26e1bf"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267617.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:23:13+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "a20c97a55ea62820cff0794c47d3520a4f167ec83ced1cc4d13df461ae9cd5ca",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "4e3307dab68bee832debffb1d56d656d424e80f15438ceb65c44e4b58ae31c9a",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:23:13+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A3",
+    "documento": "LCD-ADV-A3-1.txt",
+    "id_registro": "LCD-ED75329A1C6B",
+    "digest": "7ced7e0b6c4e57bb6a614e1402ad014f0fe0c239f96d9de37bdeab76727da783",
+    "txid": "3b70ef7204081b77737abf084cee43ec4ed29de3fda38fcc3481c138764bc017",
+    "exito": true,
+    "bloque": 14267619,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 34.114,
+    "mensaje": "Transacción enviada a mainnet. TxID: 3b70ef7204081b77737abf084cee43ec4ed29de3fda38fcc3481c138764bc017 Confirmada en el bloque 14267619.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:24:23+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A3",
+    "documento": "",
+    "id_registro": "LCD-ED75329A1C6B",
+    "digest": "",
+    "txid": "059ebfb9fbbdf2b26f2972281f96e4135572e4eab98a7cd8005d7ea284829f90",
+    "exito": true,
+    "bloque": 14267622,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 17.632,
+    "mensaje": "Transacción enviada a mainnet. TxID: 059ebfb9fbbdf2b26f2972281f96e4135572e4eab98a7cd8005d7ea284829f90 Confirmada en el bloque 14267622.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:24:40+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "3b70ef7204081b77737abf084cee43ec4ed29de3fda38fcc3481c138764bc017",
+    "exito": true,
+    "bloque": 14267619,
+    "digest_esperado": "7ced7e0b6c4e57bb6a614e1402ad014f0fe0c239f96d9de37bdeab76727da783",
+    "digest_en_cadena": "7ced7e0b6c4e57bb6a614e1402ad014f0fe0c239f96d9de37bdeab76727da783",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-ED75329A1C6B",
+      "ts": "2026-11-30T10:23:13.955719+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "7ced7e0b6c4e57bb6a614e1402ad014f0fe0c239f96d9de37bdeab76727da783"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267619.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:25:16+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "059ebfb9fbbdf2b26f2972281f96e4135572e4eab98a7cd8005d7ea284829f90",
+    "exito": true,
+    "bloque": 14267622,
+    "digest_esperado": "9f46ab82d999b6f485eb42eebccb46ee4c205d6a70d9bc5adf5ced3f7b67231f",
+    "digest_en_cadena": "9f46ab82d999b6f485eb42eebccb46ee4c205d6a70d9bc5adf5ced3f7b67231f",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-ED75329A1C6B",
+      "ts": "2026-11-30T10:24:23.082055+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "9f46ab82d999b6f485eb42eebccb46ee4c205d6a70d9bc5adf5ced3f7b67231f"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267622.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:25:17+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A3",
+    "documento": "LCD-ADV-A3-2.txt",
+    "id_registro": "LCD-4DABF338E935",
+    "digest": "39b3a48eda8e3f2f679d0708040017d9575406d3bd1c8296f1fef9a312a2be70",
+    "txid": "69f3761e9a18da93efcf46dfad7adaba12660b523eadf97c7b9b9406d3cc3ab7",
+    "exito": true,
+    "bloque": 14267627,
+    "fee_lovelace": 178173,
+    "t_confirmacion_s": 18.168,
+    "mensaje": "Transacción enviada a mainnet. TxID: 69f3761e9a18da93efcf46dfad7adaba12660b523eadf97c7b9b9406d3cc3ab7 Confirmada en el bloque 14267627.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:26:10+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A3",
+    "documento": "",
+    "id_registro": "LCD-4DABF338E935",
+    "digest": "",
+    "txid": "9dc9981e3353acdbaaf72580ca49bf62a5105b42186c1803c6d705c1297d21fa",
+    "exito": true,
+    "bloque": 14267632,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 17.599,
+    "mensaje": "Transacción enviada a mainnet. TxID: 9dc9981e3353acdbaaf72580ca49bf62a5105b42186c1803c6d705c1297d21fa Confirmada en el bloque 14267632.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:26:28+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "69f3761e9a18da93efcf46dfad7adaba12660b523eadf97c7b9b9406d3cc3ab7",
+    "exito": true,
+    "bloque": 14267627,
+    "digest_esperado": "39b3a48eda8e3f2f679d0708040017d9575406d3bd1c8296f1fef9a312a2be70",
+    "digest_en_cadena": "39b3a48eda8e3f2f679d0708040017d9575406d3bd1c8296f1fef9a312a2be70",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-4DABF338E935",
+      "ts": "2026-11-30T10:25:17.507823+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "39b3a48eda8e3f2f679d0708040017d9575406d3bd1c8296f1fef9a312a2be70"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267627.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:27:04+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "9dc9981e3353acdbaaf72580ca49bf62a5105b42186c1803c6d705c1297d21fa",
+    "exito": true,
+    "bloque": 14267632,
+    "digest_esperado": "da75367ad24a85a2e1e6dd42b0baa01e25eb2d46857969680e5857e89aa3866f",
+    "digest_en_cadena": "da75367ad24a85a2e1e6dd42b0baa01e25eb2d46857969680e5857e89aa3866f",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-4DABF338E935",
+      "ts": "2026-11-30T10:26:10.688340+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "da75367ad24a85a2e1e6dd42b0baa01e25eb2d46857969680e5857e89aa3866f"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267632.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:27:05+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A3",
+    "documento": "LCD-ADV-A3-3.txt",
+    "id_registro": "LCD-BC8D4BAB67A1",
+    "digest": "33ea9df6d6055b6ae30c23d7b96bcb878c2b8ca3810480236127dc7b291e7d0b",
+    "txid": "924f242a1af38e4683081426583bfacf9db6be2664866d7c61ef65c1b5c10217",
+    "exito": true,
+    "bloque": 14267638,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 33.908,
+    "mensaje": "Transacción enviada a mainnet. TxID: 924f242a1af38e4683081426583bfacf9db6be2664866d7c61ef65c1b5c10217 Confirmada en el bloque 14267638.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:28:14+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A3",
+    "documento": "",
+    "id_registro": "LCD-BC8D4BAB67A1",
+    "digest": "",
+    "txid": "c3b287590c4841b994aa84b9df82cc00c06f8649ea4a66de5396b990e30c88a9",
+    "exito": true,
+    "bloque": 14267639,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 18.179,
+    "mensaje": "Transacción enviada a mainnet. TxID: c3b287590c4841b994aa84b9df82cc00c06f8649ea4a66de5396b990e30c88a9 Confirmada en el bloque 14267639.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:28:32+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "924f242a1af38e4683081426583bfacf9db6be2664866d7c61ef65c1b5c10217",
+    "exito": true,
+    "bloque": 14267638,
+    "digest_esperado": "33ea9df6d6055b6ae30c23d7b96bcb878c2b8ca3810480236127dc7b291e7d0b",
+    "digest_en_cadena": "33ea9df6d6055b6ae30c23d7b96bcb878c2b8ca3810480236127dc7b291e7d0b",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-BC8D4BAB67A1",
+      "ts": "2026-11-30T10:27:05.115501+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "33ea9df6d6055b6ae30c23d7b96bcb878c2b8ca3810480236127dc7b291e7d0b"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267638.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:29:08+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "c3b287590c4841b994aa84b9df82cc00c06f8649ea4a66de5396b990e30c88a9",
+    "exito": true,
+    "bloque": 14267639,
+    "digest_esperado": "187d522f3b7ebc6f969c207c901efa3aa4778894b10d2749cc5772f8ca122f03",
+    "digest_en_cadena": "187d522f3b7ebc6f969c207c901efa3aa4778894b10d2749cc5772f8ca122f03",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-BC8D4BAB67A1",
+      "ts": "2026-11-30T10:28:14.035549+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "187d522f3b7ebc6f969c207c901efa3aa4778894b10d2749cc5772f8ca122f03"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267639.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:29:08+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A4",
+    "documento": "",
+    "id_registro": "LCD-2E52AE275EF3",
+    "digest": "",
+    "txid": "82e01ab1fd0f8d67e4f9506d4281142e7beb02cc3af655c97b999bb6800f1661",
+    "exito": true,
+    "bloque": 14267640,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 61.385,
+    "mensaje": "Transacción enviada a mainnet. TxID: 82e01ab1fd0f8d67e4f9506d4281142e7beb02cc3af655c97b999bb6800f1661 Confirmada en el bloque 14267640.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:30:10+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A4",
+    "documento": "",
+    "id_registro": "LCD-2E52AE275EF3",
+    "digest": "",
+    "txid": "6eb8c13a6c3f8a82a4d0cdd66ce406d7a1cca05d7050b3c7eccb1b6a40cd691f",
+    "exito": true,
+    "bloque": 14267642,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 17.617,
+    "mensaje": "Transacción enviada a mainnet. TxID: 6eb8c13a6c3f8a82a4d0cdd66ce406d7a1cca05d7050b3c7eccb1b6a40cd691f Confirmada en el bloque 14267642.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:31:02+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "82e01ab1fd0f8d67e4f9506d4281142e7beb02cc3af655c97b999bb6800f1661",
+    "exito": true,
+    "bloque": 14267640,
+    "digest_esperado": "d39ac2e32b87afbbcbab1b4008096ffd5ac737afec2d698c9c162f499d3c2b7a",
+    "digest_en_cadena": "d39ac2e32b87afbbcbab1b4008096ffd5ac737afec2d698c9c162f499d3c2b7a",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-2E52AE275EF3",
+      "ts": "2026-11-30T10:29:08.823163+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "d39ac2e32b87afbbcbab1b4008096ffd5ac737afec2d698c9c162f499d3c2b7a"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267640.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:31:38+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "6eb8c13a6c3f8a82a4d0cdd66ce406d7a1cca05d7050b3c7eccb1b6a40cd691f",
+    "exito": true,
+    "bloque": 14267642,
+    "digest_esperado": "d39ac2e32b87afbbcbab1b4008096ffd5ac737afec2d698c9c162f499d3c2b7a",
+    "digest_en_cadena": "d39ac2e32b87afbbcbab1b4008096ffd5ac737afec2d698c9c162f499d3c2b7a",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-2E52AE275EF3",
+      "ts": "2026-11-30T10:29:08.823163+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "d39ac2e32b87afbbcbab1b4008096ffd5ac737afec2d698c9c162f499d3c2b7a"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267642.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:31:39+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A4",
+    "documento": "",
+    "id_registro": "LCD-D3774784194C",
+    "digest": "",
+    "txid": "ac4ddd83e9baefa8b1f0f4ad9bae41bd7d56a80cc227cdf2b5551d9aec79bdac",
+    "exito": true,
+    "bloque": 14267647,
+    "fee_lovelace": 178173,
+    "t_confirmacion_s": 12.19,
+    "mensaje": "Transacción enviada a mainnet. TxID: ac4ddd83e9baefa8b1f0f4ad9bae41bd7d56a80cc227cdf2b5551d9aec79bdac Confirmada en el bloque 14267647.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:31:51+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A4",
+    "documento": "",
+    "id_registro": "LCD-D3774784194C",
+    "digest": "",
+    "txid": "1cbc1362c415c5cb666ade50cd4677c2e0d0841c1644a5533fbfec863dfdf164",
+    "exito": true,
+    "bloque": 14267650,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 17.654,
+    "mensaje": "Transacción enviada a mainnet. TxID: 1cbc1362c415c5cb666ade50cd4677c2e0d0841c1644a5533fbfec863dfdf164 Confirmada en el bloque 14267650.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:32:44+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "ac4ddd83e9baefa8b1f0f4ad9bae41bd7d56a80cc227cdf2b5551d9aec79bdac",
+    "exito": true,
+    "bloque": 14267647,
+    "digest_esperado": "7510a751903b81c4dacc2885fa22b6fb30440045375b1a5c4a6d1cf860e7bf25",
+    "digest_en_cadena": "7510a751903b81c4dacc2885fa22b6fb30440045375b1a5c4a6d1cf860e7bf25",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-D3774784194C",
+      "ts": "2026-11-30T10:31:39.507390+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "7510a751903b81c4dacc2885fa22b6fb30440045375b1a5c4a6d1cf860e7bf25"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267647.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:33:20+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "1cbc1362c415c5cb666ade50cd4677c2e0d0841c1644a5533fbfec863dfdf164",
+    "exito": true,
+    "bloque": 14267650,
+    "digest_esperado": "7510a751903b81c4dacc2885fa22b6fb30440045375b1a5c4a6d1cf860e7bf25",
+    "digest_en_cadena": "7510a751903b81c4dacc2885fa22b6fb30440045375b1a5c4a6d1cf860e7bf25",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-D3774784194C",
+      "ts": "2026-11-30T10:31:39.507390+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "7510a751903b81c4dacc2885fa22b6fb30440045375b1a5c4a6d1cf860e7bf25"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267650.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:33:21+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A4",
+    "documento": "",
+    "id_registro": "LCD-5F0D6FD6860F",
+    "digest": "",
+    "txid": "d4c1c6c5983591d548161ec9beee1c21226279a397db504393cbb512b77a5321",
+    "exito": true,
+    "bloque": 14267653,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 39.702,
+    "mensaje": "Transacción enviada a mainnet. TxID: d4c1c6c5983591d548161ec9beee1c21226279a397db504393cbb512b77a5321 Confirmada en el bloque 14267653.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:34:00+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A4",
+    "documento": "",
+    "id_registro": "LCD-5F0D6FD6860F",
+    "digest": "",
+    "txid": "e200516e60dec46b4d0ae611bd60427869a7ece334d589e5919698d89e7da87a",
+    "exito": true,
+    "bloque": 14267655,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 17.542,
+    "mensaje": "Transacción enviada a mainnet. TxID: e200516e60dec46b4d0ae611bd60427869a7ece334d589e5919698d89e7da87a Confirmada en el bloque 14267655.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:34:53+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "d4c1c6c5983591d548161ec9beee1c21226279a397db504393cbb512b77a5321",
+    "exito": true,
+    "bloque": 14267653,
+    "digest_esperado": "5ded7375391e669eae9483a5b7a22de3f4431b768c1744cc8e10977e7235d8ff",
+    "digest_en_cadena": "5ded7375391e669eae9483a5b7a22de3f4431b768c1744cc8e10977e7235d8ff",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-5F0D6FD6860F",
+      "ts": "2026-11-30T10:33:21.118111+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "5ded7375391e669eae9483a5b7a22de3f4431b768c1744cc8e10977e7235d8ff"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267653.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:35:29+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "e200516e60dec46b4d0ae611bd60427869a7ece334d589e5919698d89e7da87a",
+    "exito": true,
+    "bloque": 14267655,
+    "digest_esperado": "5ded7375391e669eae9483a5b7a22de3f4431b768c1744cc8e10977e7235d8ff",
+    "digest_en_cadena": "5ded7375391e669eae9483a5b7a22de3f4431b768c1744cc8e10977e7235d8ff",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-5F0D6FD6860F",
+      "ts": "2026-11-30T10:33:21.118111+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "5ded7375391e669eae9483a5b7a22de3f4431b768c1744cc8e10977e7235d8ff"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267655.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:35:30+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A5",
+    "documento": "LCD-ADV-A5-1.txt",
+    "id_registro": "LCD-576F25CC8916",
+    "digest": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6",
+    "txid": "4270b2851d0332754069730f53338db7d6e4acef95dd1934b06926d251d13804",
+    "exito": true,
+    "bloque": null,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": null,
+    "mensaje": "Transacción enviada a mainnet. TxID: 4270b2851d0332754069730f53338db7d6e4acef95dd1934b06926d251d13804",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:35:31+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "4270b2851d0332754069730f53338db7d6e4acef95dd1934b06926d251d13804",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:35:31+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "4270b2851d0332754069730f53338db7d6e4acef95dd1934b06926d251d13804",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:35:42+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "4270b2851d0332754069730f53338db7d6e4acef95dd1934b06926d251d13804",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:35:52+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "4270b2851d0332754069730f53338db7d6e4acef95dd1934b06926d251d13804",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:03+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "4270b2851d0332754069730f53338db7d6e4acef95dd1934b06926d251d13804",
+    "exito": true,
+    "bloque": 14267658,
+    "digest_esperado": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6",
+    "digest_en_cadena": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-576F25CC8916",
+      "ts": "2026-11-30T10:35:30.132517+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "49e74e550864d0e47ce043dfa46640f48b5673c20df70ca2eb5f57ad7fa962a6"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267658.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:13+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A5",
+    "documento": "LCD-ADV-A5-2.txt",
+    "id_registro": "LCD-B9DAB4F0A3D8",
+    "digest": "f2ca559ba1fc66211e1ed3530bf8b55ea9c16cb71af7f1ef2beb4d76ed8882cb",
+    "txid": "de77522f30ee4526e818da84f28c837924ba85562165f1dcf3c8dca364cf25da",
+    "exito": true,
+    "bloque": null,
+    "fee_lovelace": 178173,
+    "t_confirmacion_s": null,
+    "mensaje": "Transacción enviada a mainnet. TxID: de77522f30ee4526e818da84f28c837924ba85562165f1dcf3c8dca364cf25da",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:15+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "de77522f30ee4526e818da84f28c837924ba85562165f1dcf3c8dca364cf25da",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "f2ca559ba1fc66211e1ed3530bf8b55ea9c16cb71af7f1ef2beb4d76ed8882cb",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:15+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "de77522f30ee4526e818da84f28c837924ba85562165f1dcf3c8dca364cf25da",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "f2ca559ba1fc66211e1ed3530bf8b55ea9c16cb71af7f1ef2beb4d76ed8882cb",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:26+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "de77522f30ee4526e818da84f28c837924ba85562165f1dcf3c8dca364cf25da",
+    "exito": true,
+    "bloque": 14267660,
+    "digest_esperado": "f2ca559ba1fc66211e1ed3530bf8b55ea9c16cb71af7f1ef2beb4d76ed8882cb",
+    "digest_en_cadena": "f2ca559ba1fc66211e1ed3530bf8b55ea9c16cb71af7f1ef2beb4d76ed8882cb",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-B9DAB4F0A3D8",
+      "ts": "2026-11-30T10:36:14.420286+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "f2ca559ba1fc66211e1ed3530bf8b55ea9c16cb71af7f1ef2beb4d76ed8882cb"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267660.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:37+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A5",
+    "documento": "LCD-ADV-A5-3.txt",
+    "id_registro": "LCD-576FE1E41A25",
+    "digest": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2",
+    "txid": "beb8e3c159d8a7546423449091d1af1eea397b846038199e7dad0001803802f3",
+    "exito": true,
+    "bloque": null,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": null,
+    "mensaje": "Transacción enviada a mainnet. TxID: beb8e3c159d8a7546423449091d1af1eea397b846038199e7dad0001803802f3",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:38+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "beb8e3c159d8a7546423449091d1af1eea397b846038199e7dad0001803802f3",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:38+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "beb8e3c159d8a7546423449091d1af1eea397b846038199e7dad0001803802f3",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:49+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "beb8e3c159d8a7546423449091d1af1eea397b846038199e7dad0001803802f3",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:36:59+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "beb8e3c159d8a7546423449091d1af1eea397b846038199e7dad0001803802f3",
+    "exito": false,
+    "bloque": null,
+    "digest_esperado": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2",
+    "digest_en_cadena": "",
+    "metadatos": null,
+    "mensaje": "TxID no encontrado en la red (aún sin confirmar o inexistente).",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:37:10+00:00"
+  },
+  {
+    "operacion": "verificacion",
+    "txid": "beb8e3c159d8a7546423449091d1af1eea397b846038199e7dad0001803802f3",
+    "exito": true,
+    "bloque": 14267662,
+    "digest_esperado": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2",
+    "digest_en_cadena": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-576FE1E41A25",
+      "ts": "2026-11-30T10:36:37.483970+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "d3b38fa5c2aca3ebaad6c00c3d7dc69f049ca8f18d2254575ee225c88a93a8d2"
+      }
+    },
+    "mensaje": "Transacción confirmada en el bloque 14267662.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:37:20+00:00"
+  },
+  {
+    "operacion": "anclaje",
+    "caso": "A6",
+    "documento": "LCD-ADV-A6.txt",
+    "id_registro": "LCD-CE7559BAC52E",
+    "digest": "6a1345e73e4f9c7781c5a708b386cc6fddb22006f00030b7f448fc1e02353b6c",
+    "txid": "47bf00421a7a126c7fc4d3b49781de933fe7320f18c547d112ba1766593cb59c",
+    "exito": true,
+    "bloque": 14267664,
+    "fee_lovelace": 176589,
+    "t_confirmacion_s": 17.51,
+    "mensaje": "Transacción enviada a mainnet. TxID: 47bf00421a7a126c7fc4d3b49781de933fe7320f18c547d112ba1766593cb59c Confirmada en el bloque 14267664.",
+    "red": "mainnet",
+    "ts": "2026-11-30T10:38:13+00:00"
+  },
+  {
+    "operacion": "verificacion_alternativa",
+    "txid": "47bf00421a7a126c7fc4d3b49781de933fe7320f18c547d112ba1766593cb59c",
+    "proveedor": "koios",
+    "metadatos": {
+      "v": "0.2",
+      "id": "LCD-CE7559BAC52E",
+      "ts": "2026-11-30T10:37:21.455869+00:00",
+      "app": "LegalCCD",
+      "vid": "VD-E9",
+      "hashes": {
+        "SHA-256": "6a1345e73e4f9c7781c5a708b386cc6fddb22006f00030b7f448fc1e02353b6c"
+      }
+    },
+    "red": "mainnet",
+    "ts": "2026-11-30T10:38:15+00:00"
+  }
+]

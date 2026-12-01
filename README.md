@@ -12,9 +12,9 @@ depending on the institution that produced it.
 This repository contains the source code, measurement scripts, and raw experimental
 datasets accompanying the article:
 
-> J. Vázquez-Pérez and A. González-Arrieta, "A Hybrid Blockchain Architecture for
-> Privacy-Preserving Integrity Verification of Digital Chain-of-Custody Documents:
-> Design, Implementation, and Evaluation on Cardano," *IEEE Access* (under review), 2026.
+> J. Vázquez-Pérez and A. González-Arrieta, "Privacy-Aware Integrity Anchoring of Digital
+> Custody Records: A Hybrid On-Chain/Off-Chain Architecture and Empirical Evaluation on
+> Cardano," manuscript, 2026.
 
 ---
 
@@ -65,6 +65,17 @@ directly in a block explorer for as long as the ledger history remains available
 Opening any of these transactions shows the anchored metadata (label `1984`) and its
 ledger-assigned inclusion time.
 
+**Adversarial battery (E9) and provider-independent verification (E10) — added in v0.5:**
+
+- E9 runs six adversarial cases (tampered document, substituted transaction ID, altered
+  metadata, duplicate anchoring, interrupted anchoring, gateway failure) with the same
+  instrument on preprod (27 Nov 2026) and on mainnet (30 Nov 2026): 49 checks per network,
+  all with the expected outcome. Data, logs and the synthetic documents under
+  `E9_adversarial/`.
+- E10 retrieves every anchored record (151) through a second, credential-free provider
+  (Koios) from a different machine. Data under `E10_provider_independence/`.
+- Description, column dictionary and redactions in `README_E9_E10_dataset.md`.
+
 ---
 
 ## Repository layout
@@ -99,6 +110,10 @@ verificacion_hash_mediciones_cardano.csv     End-to-end verification of the 30 p
 verificacion_hash_mediciones_cardano_v2.csv  End-to-end verification of the 75 session records
                                              (full SHA-256 re-comparison); 105/105 verified in total
 REGISTROS/           Example custody record (first anchored transaction)
+E9_adversarial/      Adversarial battery, preprod and mainnet runs (CSV, JSON, logs, documents)
+E10_provider_independence/  Provider-independent verification through Koios (151 records)
+scripts_E9_E10/      Runner and verifier for E9 and E10
+README_E9_E10_dataset.md    Description of the E9 and E10 datasets
 ```
 
 ---
@@ -115,7 +130,7 @@ REGISTROS/           Example custody record (first anchored transaction)
   (preprod for the main campaign; mainnet for the external-validation campaign).
 
 The experimental campaign reported in the article was run on an Apple MacBook Pro
-14-inch (2023), Apple M3 Pro, 18 GB unified memory, macOS 26.5. The hashing throughput
+14-inch (2023), Apple M3 Pro, 18 GB unified memory, macOS 26.5.1. The hashing throughput
 figures are hardware-accelerated on ARM and will differ on other CPUs.
 
 ---

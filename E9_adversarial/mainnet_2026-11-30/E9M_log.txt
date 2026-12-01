@@ -1,0 +1,116 @@
+===========================================================
+ E9M - Bateria adversarial (red de produccion)
+===========================================================
+Fecha y hora: 30/11/2026 11:12:43,99
+Equipo:       workstation
+Prototipo:    <project>\Software producci�n\Soft\v03_Interfaz mejorada
+Interprete:   <python>\python.exe
+
+============================================================
+ E9. Bateria adversarial
+============================================================
+Prototipo : <project>\Software producci�n\Soft\v03_Interfaz mejorada
+Red       : mainnet
+Endpoint  : https://cardano-mainnet.blockfrost.io/api
+Config    : <project>\_AP\03_Experimentos\mainnet\config_mainnet.json
+Cartera   : addr1v9dghr8h4tgf9n34wy0pr6gqlpl7ajqa5pulz57pjn4we2g9zaf5z
+Entorno   : Windows-AMD64-workstation
+Casos     : A1,A2,A3,A4,A5,A6
+Repeticiones por caso: 3
+Saldo     : 10.000000 ADA
+Anclajes estimados: 25  (~4.375 ADA en comisiones)
+
+Comprobacion previa superada. No se ha emitido ninguna transaccion.
+===========================================================
+ Bateria adversarial completa
+===========================================================
+============================================================
+ E9. Bateria adversarial
+============================================================
+Prototipo : <project>\Software producci�n\Soft\v03_Interfaz mejorada
+Red       : mainnet
+Endpoint  : https://cardano-mainnet.blockfrost.io/api
+Config    : <project>\_AP\03_Experimentos\mainnet\config_mainnet.json
+Cartera   : addr1v9dghr8h4tgf9n34wy0pr6gqlpl7ajqa5pulz57pjn4we2g9zaf5z
+Entorno   : Windows-AMD64-workstation
+Casos     : A1,A2,A3,A4,A5,A6
+Repeticiones por caso: 3
+Saldo     : 10.000000 ADA
+Anclajes estimados: 25  (~4.375 ADA en comisiones)
+
+
+--- A1. Documento modificado despues del anclaje ---
+   [OK  ] A1.1  anclaje de referencia  ->  confirmado en bloque 14267590
+   [OK  ] A1.1  modificacion de un byte  ->  discordancia detectada
+   [OK  ] A1.1  alteracion del sello temporal  ->  discordancia detectada
+   [OK  ] A1.1  espacio anadido al final  ->  discordancia detectada
+   [OK  ] A1.2  anclaje de referencia  ->  confirmado en bloque 14267594
+   [OK  ] A1.2  modificacion de un byte  ->  discordancia detectada
+   [OK  ] A1.2  alteracion del sello temporal  ->  discordancia detectada
+   [OK  ] A1.2  espacio anadido al final  ->  discordancia detectada
+   [OK  ] A1.3  anclaje de referencia  ->  confirmado en bloque 14267599
+   [OK  ] A1.3  modificacion de un byte  ->  discordancia detectada
+   [OK  ] A1.3  alteracion del sello temporal  ->  discordancia detectada
+   [OK  ] A1.3  espacio anadido al final  ->  discordancia detectada
+
+--- A2. Sustitucion de TxID ---
+   [OK  ] A2.1  anclajes de referencia  ->  dos anclajes confirmados
+   [OK  ] A2.1  TxID de otro registro legitimo  ->  discordancia detectada
+   [OK  ] A2.1  TxID valido pero inexistente  ->  no encontrado en la red
+   [OK  ] A2.2  anclajes de referencia  ->  dos anclajes confirmados
+   [OK  ] A2.2  TxID de otro registro legitimo  ->  discordancia detectada
+   [OK  ] A2.2  TxID valido pero inexistente  ->  no encontrado en la red
+   [OK  ] A2.3  anclajes de referencia  ->  dos anclajes confirmados
+   [OK  ] A2.3  TxID de otro registro legitimo  ->  discordancia detectada
+   [OK  ] A2.3  TxID valido pero inexistente  ->  no encontrado en la red
+
+--- A3. Alteracion de metadatos ---
+   [OK  ] A3.1  segundo anclaje con el mismo id de registro  ->  original integro
+   [OK  ] A3.1  coexistencia de ambos registros  ->  dos registros distinguibles
+   [OK  ] A3.1  alteracion del informe local exportado  ->  discordancia detectada
+   [OK  ] A3.2  segundo anclaje con el mismo id de registro  ->  original integro
+   [OK  ] A3.2  coexistencia de ambos registros  ->  dos registros distinguibles
+   [OK  ] A3.2  alteracion del informe local exportado  ->  discordancia detectada
+   [OK  ] A3.3  segundo anclaje con el mismo id de registro  ->  original integro
+   [OK  ] A3.3  coexistencia de ambos registros  ->  dos registros distinguibles
+   [OK  ] A3.3  alteracion del informe local exportado  ->  discordancia detectada
+
+--- A4. Duplicado y repeticion ---
+   [OK  ] A4.1  anclaje del mismo payload dos veces  ->  dos TxID distintos
+   [OK  ] A4.1  recuperacion de ambos duplicados  ->  ambos recuperables, bloques 14267640 y 14267642
+   [OK  ] A4.2  anclaje del mismo payload dos veces  ->  dos TxID distintos
+   [OK  ] A4.2  recuperacion de ambos duplicados  ->  ambos recuperables, bloques 14267647 y 14267650
+   [OK  ] A4.3  anclaje del mismo payload dos veces  ->  dos TxID distintos
+   [OK  ] A4.3  recuperacion de ambos duplicados  ->  ambos recuperables, bloques 14267653 y 14267655
+
+--- A5. Anclaje interrumpido ---
+   [OK  ] A5.1  interrupcion tras el envio, antes de confirmar  ->  enviada sin confirmacion local registrada
+   [OK  ] A5.1  consulta posterior del estado real  ->  confirmada en bloque 14267658; un reintento ciego habria duplicado (vease A4)
+   [OK  ] A5.1  interrupcion antes del envio  ->  sin TxID emitido
+   [OK  ] A5.2  interrupcion tras el envio, antes de confirmar  ->  enviada sin confirmacion local registrada
+   [OK  ] A5.2  consulta posterior del estado real  ->  confirmada en bloque 14267660; un reintento ciego habria duplicado (vease A4)
+   [OK  ] A5.2  interrupcion antes del envio  ->  sin TxID emitido
+   [OK  ] A5.3  interrupcion tras el envio, antes de confirmar  ->  enviada sin confirmacion local registrada
+   [OK  ] A5.3  consulta posterior del estado real  ->  confirmada en bloque 14267662; un reintento ciego habria duplicado (vease A4)
+   [OK  ] A5.3  interrupcion antes del envio  ->  sin TxID emitido
+
+--- A6. Fallo del gateway ---
+   [OK  ] A6.1  anclaje previo de referencia  ->  confirmado en bloque 14267664
+   [OK  ] A6.1  clave de API invalida  ->  fallo cerrado, sin TxID
+   [OK  ] A6.2  endpoint del gateway inexistente  ->  fallo cerrado, sin TxID
+   [OK  ] A6.3  gateway caido, verificacion por via alternativa  ->  recuperado identico via Koios
+
+============================================================
+ Resumen. 49 comprobaciones en 25.4 min
+============================================================
+  Detecciones correctas  : 39
+  Pasos de preparacion   : 10
+  Fallos                 : 0
+
+  <project>\_AP\03_Experimentos\mainnet\..\resultados\E9_adversarial_M.csv
+  <project>\_AP\03_Experimentos\mainnet\..\resultados\E9_detalle_M.json
+[codigo de salida: 0]
+
+===========================================================
+ FIN. 30/11/2026 11:38:15,25
+===========================================================

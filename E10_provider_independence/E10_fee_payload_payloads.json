@@ -1,0 +1,167 @@
+{
+  "44bee47715de96a9891c4445584fb3a5f10efbb477cf0f4fe118010d1782822d": {
+    "tx_hash": "44bee47715de96a9891c4445584fb3a5f10efbb477cf0f4fe118010d1782822d",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-8F8B9A7BAF83",
+        "ts": "2026-07-08T06:34:39+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C2-1",
+        "hashes": {
+          "SHA-256": "598d3867eb6996bdfa23bc7106a7fda12edcc411310d3a4347acc9eada08b8d6",
+          "SHA-512": [
+            "ef929d6cf80575c7742e2c6444cebff07c06cf6248fdd3e65847a5245b6ef92c",
+            "a87f2c34d99cab7fe55f415716e4eb5fbf029049768ecb50bed522352d736957"
+          ]
+        }
+      }
+    }
+  },
+  "d6c0e19202a5908f52070c077fec47c4262f54710cade2c0337266d2a3116f93": {
+    "tx_hash": "d6c0e19202a5908f52070c077fec47c4262f54710cade2c0337266d2a3116f93",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-52C454B0129E",
+        "ts": "2026-07-08T06:32:51+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C1-3",
+        "hashes": {
+          "SHA-256": "9c4529db561d2fd4acc3d7ec9b3a5602c7c7934c9d3d42f638b5f05f3c6123ef"
+        }
+      }
+    }
+  },
+  "a100821a8efb680b24c00864760376de36a9186789b1c099ec88c24b1ec7c66e": {
+    "tx_hash": "a100821a8efb680b24c00864760376de36a9186789b1c099ec88c24b1ec7c66e",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-A07779EDB173",
+        "ts": "2026-07-08T06:37:13+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C3-1",
+        "hashes": {
+          "MD5": "e21429935a3a0d9c27ac7c3e255aea4e",
+          "SHA-1": "126d4a5997a372fd18eda1f09d8a808da2e3c251",
+          "SHA-256": "5deb52f64c9e253f0ee35a39f906c718d681ba54d5132cd0c34ec228599bb700",
+          "SHA-512": [
+            "962fcfb81d2f656b726f05ac5944dcc42139ef8fc470d4aa03a4005522741ee2",
+            "0bf475f41dcd55cb238e2ed74d5de166497950c5ec11c369eb482bc0286642f4"
+          ]
+        }
+      }
+    }
+  },
+  "19d26b50c610001179c807014e7db86a311e2bda7d4a2719eeeb1d1c19a0edfd": {
+    "tx_hash": "19d26b50c610001179c807014e7db86a311e2bda7d4a2719eeeb1d1c19a0edfd",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-04F098395F73",
+        "ts": "2026-07-08T06:35:46+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C2-2",
+        "hashes": {
+          "SHA-256": "e50a492b2a6177ae43ff05b6299eb9c02be4b5e91da11a2e8342887e9a163ecb",
+          "SHA-512": [
+            "a95884a015b4df313215410ea5a88721a764fb4e828b1d3b8d509978db7a5915",
+            "14c714136a3b2f096695b7ec9214f676598aef23499df832d3c453cddfb98ad6"
+          ]
+        }
+      }
+    }
+  },
+  "aec90d8199c9a365b5550c62534ab890cd30ede5fd4a1594de527228d433f580": {
+    "tx_hash": "aec90d8199c9a365b5550c62534ab890cd30ede5fd4a1594de527228d433f580",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-59B04572E9A1",
+        "ts": "2026-07-08T06:36:22+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C2-3",
+        "hashes": {
+          "SHA-256": "d97fc9bc17c3a7d15c4906452faeb0ec330157b19fb6797f791d09808d5b78ff",
+          "SHA-512": [
+            "1a9754f5c0d77378832f39049877ab2228c2c091eb5a13c78391b6b1e32638b4",
+            "d3292b447037c43f9ac5e8f4fe13dd06a5a5447d7b0d2c4ecdd8d716a722eba3"
+          ]
+        }
+      }
+    }
+  },
+  "ac45ad893f1f9fc80b489b7dcf40b75e5c422abd7d7f9616e5a922e38c3370f4": {
+    "tx_hash": "ac45ad893f1f9fc80b489b7dcf40b75e5c422abd7d7f9616e5a922e38c3370f4",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-62AD394F7E7B",
+        "ts": "2026-07-08T06:38:35+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C3-3",
+        "hashes": {
+          "MD5": "47695f72f7ca764a1b98a1e3e6306a47",
+          "SHA-1": "5d2484dea6fe73e1bfdc077f7beb0abfd38bec4e",
+          "SHA-256": "b8dc8fec8cc50be82a4a6593a3fd6ec23db47965d659ec670b6ab4dc02d00068",
+          "SHA-512": [
+            "fb5ee55e62b7ea8ef0f4f4435836703d6119eef46fe2294095683b160af8fc50",
+            "bd4d534ccee5be4527e40e806444e374a6b0c016ab973ece9ce2e9341801f1d7"
+          ]
+        }
+      }
+    }
+  },
+  "5c11be826d0de9a9269f0530f61ae8afd9f54768393c1fd299f9830ada38166d": {
+    "tx_hash": "5c11be826d0de9a9269f0530f61ae8afd9f54768393c1fd299f9830ada38166d",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-71D2ECB03DFC",
+        "ts": "2026-07-08T06:37:54+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C3-2",
+        "hashes": {
+          "MD5": "1d5bcf384ef3de6a9bfdbac1ce9e870e",
+          "SHA-1": "ca2f4e524e4fff63e2ef191bb92294c2fe94b14e",
+          "SHA-256": "b202c8e8ffb45891d4f442dee9c0db730483d0dbf2aef970f8401e08b6534370",
+          "SHA-512": [
+            "8629a82c6b51becc3b1065f38b78a8551018086674cd186c7e949095dc4e9401",
+            "da77a0b5d2e1972f35508602f6933b50fc21fa7cc2a7b1ca490d2bd3496ed805"
+          ]
+        }
+      }
+    }
+  },
+  "f187510335af7cea7a725c1c88bcfcc38f1d12cac4672fc386d2079f14a7de16": {
+    "tx_hash": "f187510335af7cea7a725c1c88bcfcc38f1d12cac4672fc386d2079f14a7de16",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-74B714A168CD",
+        "ts": "2026-07-08T06:31:39+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C1-2",
+        "hashes": {
+          "SHA-256": "714c79eeb386b934d868b66aaed3e2483f26abeff05403999c3598d11607e4f9"
+        }
+      }
+    }
+  },
+  "0371deb47ec5017395a5e61c6c4885a40ecdd66e77f8152cc19c44db31cd1700": {
+    "tx_hash": "0371deb47ec5017395a5e61c6c4885a40ecdd66e77f8152cc19c44db31cd1700",
+    "metadata": {
+      "1984": {
+        "v": "0.2",
+        "id": "LCD-26EBFC7CF50E",
+        "ts": "2026-07-08T06:30:21+00:00",
+        "app": "LegalCCD",
+        "vid": "VD-FEE-C1-1",
+        "hashes": {
+          "SHA-256": "89e41f7997135e9c8aada721934411a6a4d4e54368f164d059261db7fef3b6ab"
+        }
+      }
+    }
+  }
+}

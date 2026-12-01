@@ -1,0 +1,43 @@
+==============================================================
+  LEGALCCD — REGISTRO DE VESTIGIO DIGITAL
+  Sistema de Cadena de Custodia Digital · v0.1
+==============================================================
+
+  IDENTIFICACIÓN DEL REGISTRO
+--------------------------------------------------------------
+  ID de registro               LCD-B0D3B805FDB0
+  Generado (UTC)               2026-11-27T18:54:32.299941+00:00
+
+  DATOS DEL CASO
+--------------------------------------------------------------
+
+  VESTIGIO DIGITAL
+--------------------------------------------------------------
+  Identificador del vestigio   VD-E9
+
+  ARCHIVO
+--------------------------------------------------------------
+  Nombre (con extensión)       LCD-ADV-A3-3.txt
+
+  VALORES HASH
+--------------------------------------------------------------
+  SHA-256                      ca423623c7dd3feb7282ef428bc0bdbde0b6a48a04ac5745b32b05d5f364eaa9
+
+  ACTUANTE
+--------------------------------------------------------------
+
+  ESTADO EN BLOCKCHAIN
+--------------------------------------------------------------
+  Red Cardano                  preprod
+  TxID                         pendiente (v0.2)
+  Estado                       pendiente
+
+==============================================================
+  NOTA DE PRIVACIDAD
+--------------------------------------------------------------
+  Este reporte se almacena exclusivamente en local.
+  Los hashes son funciones unidireccionales: no permiten
+  reconstruir el contenido del vestigio original.
+  Los datos personales de este reporte NUNCA se envían
+  a la red blockchain.
+==============================================================

@@ -1,0 +1,16 @@
+# Credentials and keys: never commit
+claves/
+*.skey
+*.vkey
+config.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

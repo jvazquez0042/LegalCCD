@@ -1,0 +1,100 @@
+===========================================================
+ E10 - Verificacion independiente multiproveedor
+===========================================================
+Fecha y hora: 26/11/2026 10:58:24,55
+Equipo:       workstation
+Usuario:      <user>
+Carpeta:      <project>\_AP\03_Experimentos\
+Interprete:   <python>\python.exe
+
+--- Version del interprete ---
+Python 3.13.2
+
+===========================================================
+ PASO 1. Prueba de humo (2 transacciones, preprod)
+===========================================================
+Red: preprod  Endpoint: https://preprod.koios.rest/api/v1
+Maquina: Windows-AMD64-workstation
+Transacciones a verificar: 2
+Autenticacion: ninguna (nivel publico de Koios)
+
+Lote 1: 2 transacciones... 2 respuestas en 1.92 s
+
+Resultados en <project>\_AP\03_Experimentos\resultados\E10_prueba_humo.csv
+Payloads integros en <project>\_AP\03_Experimentos\resultados\E10_prueba_humo_payloads.json
+
+Resumen:
+  Concordantes:             0
+  Discordantes:             0
+  Recuperados sin cotejo:   2
+  Fallos:                   0
+[codigo de salida: 0]
+
+===========================================================
+ PASO 2. Campana de preprod (105 transacciones)
+===========================================================
+Red: preprod  Endpoint: https://preprod.koios.rest/api/v1
+Maquina: Windows-AMD64-workstation
+Transacciones a verificar: 105
+Autenticacion: ninguna (nivel publico de Koios)
+
+Lote 1: 25 transacciones... 25 respuestas en 0.31 s
+Lote 2: 25 transacciones... 25 respuestas en 0.25 s
+Lote 3: 25 transacciones... 25 respuestas en 0.44 s
+Lote 4: 25 transacciones... 25 respuestas en 0.45 s
+Lote 5: 5 transacciones... 5 respuestas en 0.54 s
+
+Resultados en <project>\_AP\03_Experimentos\resultados\E10_preprod.csv
+Payloads integros en <project>\_AP\03_Experimentos\resultados\E10_preprod_payloads.json
+
+Resumen:
+  Concordantes:             75
+  Discordantes:             0
+  Recuperados sin cotejo:   30
+  Fallos:                   0
+[codigo de salida: 0]
+
+===========================================================
+ PASO 3. Validacion externa en mainnet (37 transacciones)
+===========================================================
+Red: mainnet  Endpoint: https://api.koios.rest/api/v1
+Maquina: Windows-AMD64-workstation
+Transacciones a verificar: 37
+Autenticacion: ninguna (nivel publico de Koios)
+
+Lote 1: 25 transacciones... 25 respuestas en 0.39 s
+Lote 2: 12 transacciones... 12 respuestas en 0.27 s
+
+Resultados en <project>\_AP\03_Experimentos\resultados\E10_mainnet.csv
+Payloads integros en <project>\_AP\03_Experimentos\resultados\E10_mainnet_payloads.json
+
+Resumen:
+  Concordantes:             0
+  Discordantes:             0
+  Recuperados sin cotejo:   37
+  Fallos:                   0
+[codigo de salida: 0]
+
+===========================================================
+ PASO 4. Serie fee/payload (9 transacciones, preprod)
+===========================================================
+Red: preprod  Endpoint: https://preprod.koios.rest/api/v1
+Maquina: Windows-AMD64-workstation
+Transacciones a verificar: 9
+Autenticacion: ninguna (nivel publico de Koios)
+
+Lote 1: 9 transacciones... 9 respuestas en 0.60 s
+
+Resultados en <project>\_AP\03_Experimentos\resultados\E10_fee_payload.csv
+Payloads integros en <project>\_AP\03_Experimentos\resultados\E10_fee_payload_payloads.json
+
+Resumen:
+  Concordantes:             0
+  Discordantes:             0
+  Recuperados sin cotejo:   9
+  Fallos:                   0
+[codigo de salida: 0]
+
+===========================================================
+ FIN. 26/11/2026 10:58:39,05
+===========================================================
