@@ -1,0 +1,13 @@
+{
+  "title": "LegalCCD: Source code, measurement scripts, and experimental datasets",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Vázquez-Pérez, Juan",
+      "affiliation": "Universidad de Salamanca",
+      "orcid": "0009-0008-3938-0676"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["blockchain", "Cardano", "digital forensics", "chain of custody", "integrity anchoring"]
+}
